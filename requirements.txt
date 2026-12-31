@@ -1,0 +1,6 @@
+numpy>=1.26,<2.3
+scipy>=1.10,<1.16
+pandas>=2.0,<2.4
+scikit-learn>=1.6,<1.7
+torch>=2.1
+tabpfn==2.0.0
